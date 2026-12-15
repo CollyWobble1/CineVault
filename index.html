@@ -1,95 +1,86 @@
 <!DOCTYPE html>
-<html lang ="en">
+<html lang="en">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>CineVault</title>
-        
     </head>
     <body bgcolor="#000000" text="#FFFFFF">
         <header style="text-align: center;">
             <h1>
-            <a href="index.html">
-            <img src="images/cinevault-logo-funky.png" alt="CineVault Logo" width="420" height="70" href="index.html">
-            </a>
+                <a href="index.html">
+                    <img src="images/cinevault-logo-funky.png" alt="CineVault Logo" width="245" height="70">
+                </a>
             </h1>
-            
         </header>
         <nav style="text-align: center;">
-            
             <a href="#trending">Trending</a> |
-            <a href="#personalized">Recommended For You</a> |
+            <a href="#personalized">Recommended For You</a>
         </nav>
         <section id="trending">
-        <h2>Trending Right Now</h2>
+            <h2>Trending Right Now</h2>
             <p>These are trending right now</p>
-        <article>
-            <h3>SpiderMan</h3>
-    
-            <a href="#details"><img src="images/SpiderMan.png" alt="SpiderMan" width="200" height="300"></a>
-            <p>SpiderMan is a popular superhero movie.</p>
-        </article>
-        <article>
-            <h3>BadDay</h3>
-            <a href="#details"><img src="images/BadDay.png" alt="BadDay" width="200" height="300"></a>
-            <p>BadDay is a popular movie.</p>
-        </article>
+            <article>
+                <h3>SpiderMan</h3>
+                <a href="#details"><img src="images/SpiderMan.png" alt="SpiderMan" width="200" height="300"></a>
+                <p>SpiderMan is a popular superhero movie.</p>
+            </article>
+            <article>
+                <h3>BadDay</h3>
+                <a href="#details"><img src="images/BadDay.png" alt="BadDay" width="200" height="300"></a>
+                <p>BadDay is a popular movie.</p>
+            </article>
         </section>
         <section id="details">
-    <h2>Movie Details</h2>
-    <div>
-        <table border="1" cellpadding="10" cellspacing="0">
-            <caption><b>SpiderMan</b></caption>
-            <tr>
-                <th>Director</th>
-                <td>Sam Raimi</td>
-            </tr>
-            <tr>
-                <th>Year</th>
-                <td>2002</td>
-            </tr>
-            <tr>
-                <th>Runtime</th>
-                <td>121 minutes</td>
-            </tr>
-            <tr>
-                <th>Genre</th>
-                <td>Action, Adventure</td>
-            </tr>
-            <tr>
-                <th>Rating</th>
-                <td><span>7.4/10</span></td>
-            </tr>
-        </table>
-    </div>
-</section>
-        <section id="personalized">
-        <h3>Recommended For You</h3>
-
-        <b>Help us improve our recommendations!</b>
-        <form>
-            <p>What is your favorite genre?</p>
-            <input type="radio" id="action" name="genre" value="action">
-            <label for ="action">Action</label><br>
-            <input type="radio" id="comedy" name="genre" value="comedy">
-            <label for ="comedy">Comedy</label><br>
-            <input type="radio" id="drama" name="genre" value="Thriller">
-            <label for ="drama">Thriller</label><br>
-            <input type="radio" id="horror" name="genre" value="horror">
-            <label for ="horror">Horror</label><br>
-        </form>
-        
+            <h2>Movie Details</h2>
+            <div>
+                <table border="1" cellpadding="10" cellspacing="0">
+                    <caption><b>SpiderMan</b></caption>
+                    <tr>
+                        <th>Director</th>
+                        <td>Sam Raimi</td>
+                    </tr>
+                    <tr>
+                        <th>Year</th>
+                        <td>2002</td>
+                    </tr>
+                    <tr>
+                        <th>Runtime</th>
+                        <td>121 minutes</td>
+                    </tr>
+                    <tr>
+                        <th>Genre</th>
+                        <td>Action, Adventure</td>
+                    </tr>
+                    <tr>
+                        <th>Rating</th>
+                        <td><span>7.4/10</span></td>
+                    </tr>
+                </table>
+            </div>
         </section>
-        <section id="Genres">
-        <h3>Genres</h3>
-        <ul>
-            <a href="action.html" target="_blank"><li>Action</li></a>
-            <a href="comedy.html" target="_blank"><li>Comedy</li></a>       
-           
-        </ul>
+        <section id="personalized">
+            <h2>Recommended For You</h2>
+            <b>Help us improve our recommendations!</b>
+            <form>
+                <p>What is your favorite genre?</p>
+                <input type="radio" id="action" name="genre" value="action">
+                <label for="action">Action</label><br>
+                <input type="radio" id="comedy" name="genre" value="comedy">
+                <label for="comedy">Comedy</label><br>
+                <input type="radio" id="thriller" name="genre" value="thriller">
+                <label for="thriller">Thriller</label><br>
+                <input type="radio" id="horror" name="genre" value="horror">
+                <label for="horror">Horror</label><br>
+            </form>
+        </section>
+        <section id="genres">
+            <h2>Genres</h2>
+            <ul>
+                <li><a href="#">Action</a></li>
+                <li><a href="#">Comedy</a></li>
+            </ul>
         </section>
         <hr>
-        <form action
-
     </body>
 </html>
