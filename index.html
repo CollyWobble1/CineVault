@@ -4,21 +4,30 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>CineVault</title>
+        <link rel ="Stylesheet" href="styles.css">
     </head>
     <body bgcolor="#000000" text="#FFFFFF">
-        <header style="text-align: center;">
+        <header style="text-align: left;">
             <h1>
                 <a href="index.html">
-                    <img src="images/cinevault-logo-funky.png" alt="CineVault Logo" width="245" height="70">
+                    <img src="images/CineVault-logo.png" alt="CineVault Logo" width="245" height="70">
                 </a>
             </h1>
         </header>
-        <nav style="text-align: center;">
-            <a href="#trending">Trending</a> |
+        <nav style="text-align: left;">
+            <a href="#trending-movies">Movies</a> |
+            <a href = "#trending-shows">Shows</a> |
             <a href="#personalized">Recommended For You</a>
+           
         </nav>
-        <section id="trending">
-            <h2>Trending Right Now</h2>
+        <section id = "Search" >
+            <form>
+                <input type="text" placeholder="Search for movies..." name="search">
+                <input type="submit" value="Search" >
+            </form>
+        </section>
+        <section id="trending-movies">
+            <h2>Trending Movies</h2>
             <p>These are trending right now</p>
             <article>
                 <h3>SpiderMan</h3>
@@ -31,14 +40,106 @@
                 <p>BadDay is a popular movie.</p>
             </article>
         </section>
+            <section id="trending-shows">
+            <h2>Trending Shows</h2>
+            <p>These are trending right now</p>
+            <article>
+                <h3>SpiderMan</h3>
+                <a href="#details"><img src="images/SpiderMan.png" alt="SpiderMan" width="200" height="300"></a>
+                <p>SpiderMan is a popular superhero movie.</p>
+            </article>
+            <article>
+                <h3>BadDay</h3>
+                <a href="#details"><img src="images/BadDay.png" alt="BadDay" width="200" height="300"></a>
+                <p>BadDay is a popular movie.</p>
+            </article>
+        </section>
+        <section id="personalized">
+    <h2>Recommended For You</h2>
+    <b>Help us improve our recommendations!</b>
+    <br>
+    <form action="#" method="post">
+
+        <fieldset>
+            <legend><b>1. What do you like to watch?</b></legend>
+
+            Favourite genres (pick any):<br>
+            <input type="checkbox" id="g-action" name="genre" value="action">
+            <label for="g-action">Action</label>
+            <input type="checkbox" id="g-comedy" name="genre" value="comedy">
+            <label for="g-comedy">Comedy</label>
+            <input type="checkbox" id="g-thriller" name="genre" value="thriller">
+            <label for="g-thriller">Thriller</label>
+            <input type="checkbox" id="g-horror" name="genre" value="horror">
+            <label for="g-horror">Horror</label>
+            <input type="checkbox" id="g-drama" name="genre" value="drama">
+            <label for="g-drama">Drama</label>
+            <input type="checkbox" id="g-scifi" name="genre" value="scifi">
+            <label for="g-scifi">Sci-Fi</label>
+            <br><br>
+
+            Content type:<br>
+            <input type="radio" id="t-movies" name="type" value="movies" required>
+            <label for="t-movies">Movies</label>
+            <input type="radio" id="t-shows" name="type" value="shows">
+            <label for="t-shows">Shows</label>
+            <input type="radio" id="t-both" name="type" value="both">
+            <label for="t-both">Both</label>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend><b>2. Language and length</b></legend>
+
+            <label for="language">Preferred language:</label>
+            <select id="language" name="language">
+                <option value="english">English</option>
+                <option value="hindi">Hindi</option>
+                <option value="tamil">Tamil</option>
+                <option value="telugu">Telugu</option>
+                <option value="korean">Korean</option>
+                <option value="any">Any</option>
+            </select>
+            <br><br>
+
+            <label for="length">Preferred length:</label>
+            <select id="length" name="length">
+                <option value="short">Under 90 minutes</option>
+                <option value="medium">90 to 120 minutes</option>
+                <option value="long">Over 120 minutes</option>
+            </select>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend><b>3. How are you feeling today?</b></legend>
+            <input type="radio" id="m-good" name="mood" value="good">
+            <label for="m-good">Good</label>
+            <input type="radio" id="m-neutral" name="mood" value="neutral">
+            <label for="m-neutral">Neutral</label>
+            <input type="radio" id="m-bad" name="mood" value="bad">
+            <label for="m-bad">Bad</label>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend><b>4. Your watch history</b></legend>
+            <label for="history">Movies or shows you loved:</label><br>
+            <textarea id="history" name="history" rows="4" cols="40" placeholder="Spider-Man, Breaking Bad"></textarea>
+        </fieldset>
+
+        <br>
+        <input type="submit" value="Get Recommendations">
+        <input type="reset">
+    </form>
+</section>
+       
         <section id="details">
             <h2>Movie Details</h2>
             <div>
-                <table border="1" cellpadding="10" cellspacing="0">
+                <table border="3" cellpadding="10" cellspacing="10">
                     <caption><b>SpiderMan</b></caption>
                     <tr>
                         <th>Director</th>
                         <td>Sam Raimi</td>
+                 
                     </tr>
                     <tr>
                         <th>Year</th>
@@ -58,21 +159,7 @@
                     </tr>
                 </table>
             </div>
-        </section>
-        <section id="personalized">
-            <h2>Recommended For You</h2>
-            <b>Help us improve our recommendations!</b>
-            <form>
-                <p>What is your favorite genre?</p>
-                <input type="radio" id="action" name="genre" value="action">
-                <label for="action">Action</label><br>
-                <input type="radio" id="comedy" name="genre" value="comedy">
-                <label for="comedy">Comedy</label><br>
-                <input type="radio" id="thriller" name="genre" value="thriller">
-                <label for="thriller">Thriller</label><br>
-                <input type="radio" id="horror" name="genre" value="horror">
-                <label for="horror">Horror</label><br>
-            </form>
+
         </section>
         <section id="genres">
             <h2>Genres</h2>
@@ -81,6 +168,16 @@
                 <li><a href="#">Comedy</a></li>
             </ul>
         </section>
+
         <hr>
+        
+        <section id="about">
+            <h2>About CineVault</h2>
+            <p>CineVault is a movie recommendation website that helps you discover new movies based on</p>
+        </section>
+        <footer>
+            <p>&copy; 2026 CineVault. All rights reserved.</p>
+            <a href="https://github.com/CollyWobble1/cinevault" target="_blank">GitHub Repository</a>
+        </footer>
     </body>
-</html>
+    </html>
