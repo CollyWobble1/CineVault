@@ -4,27 +4,42 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>CineVault</title>
+        <link rel="icon" href="images/favicon.png" type="image/png">
         <link rel ="Stylesheet" href="styles.css">
     </head>
-    <body bgcolor="#000000" text="#FFFFFF">
+    <body >
         <header style="text-align: left;">
+           <div class="logo">
             <h1>
                 <a href="index.html">
                     <img src="images/CineVault-logo.png" alt="CineVault Logo" width="245" height="70">
                 </a>
             </h1>
-        </header>
-        <nav style="text-align: left;">
+        </div>
+        <nav class ="navigation">
             <a href="#trending-movies">Movies</a> |
             <a href = "#trending-shows">Shows</a> |
             <a href="#personalized">Recommended For You</a>
-           
         </nav>
+        </header>
+           
+        
         <section id = "Search" >
             <form>
                 <input type="text" placeholder="Search for movies..." name="search">
                 <input type="submit" value="Search" >
             </form>
+        </section>
+        <section id = "Featured" class="Featured">
+            <h2>Featured title</h2>
+            <p>Rating: 8.5/10</p>
+            
+            <img src="images/BadDay.png" alt="Featured Movie"> 
+
+                <a href = "#">Watch Now</a>
+                <a href = "#">Trailer</a>
+                <a href = "#">WatchList</a>
+
         </section>
         <section id="trending-movies">
             <h2>Trending Movies</h2>
